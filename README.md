@@ -44,7 +44,7 @@ A project focusing on predicting a coffee shop's **Daily Sales ($)** based on op
 
 ## 3.  Customer Purchase Prediction
 
-A classification project using the **Gaussian Naive Bayes** algorithm to predict customer purchasing behavior based on demographics.
+A classification project using the **Gaussian Naive Bayes** algorithm to predict customer purchasing behavior based on demographics
 
 ###  Key Features
 * **Data Cleaning**: Automatically handles missing data points using `dropna()`.
