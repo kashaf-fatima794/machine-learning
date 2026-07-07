@@ -9,6 +9,7 @@ Welcome to this collection of Machine Learning mini-projects! This repository sh
 2. [ Coffee Shop Sales Prediction (SVR & Linear Regression)](#2-coffee-shop-sales-prediction)
 3. [ Customer Purchase Prediction (Gaussian Naive Bayes)](#3-customer-purchase-prediction)
 4. [ Student Course Completion Prediction (Logistic Regression)](#4-student-course-completion-prediction)
+5. [ Customer Churn Prediction (Random Forest)](#4-Customer-Churn-prediction)
 
 ---
 
